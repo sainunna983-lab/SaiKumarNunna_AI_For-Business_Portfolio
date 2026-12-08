@@ -2,6 +2,8 @@
 **Sai Kumar Nunna**<br>
 *CIS 5523 – Applied AI: Solutions for Business and Technology | SBU Worldwide Campus*<br>
 
+---
+
 ## Reflection<br>
 
 ### Key Takeaways Across Modules<br>
@@ -16,11 +18,12 @@ Throughout CIS 5523, I progressed from foundational machine learning concepts to
 ### Preparation for Real-World ML Tasks<br>
 Completing these seven applied projects bridged the gap between theoretical formulas and production-oriented workflows in Google Colaboratory. Evaluating models using precision, recall, confusion matrices, and runtime efficiency prepared me to translate business requirements into measurable technical solutions, diagnose model bottlenecks, and communicate trade-offs clearly to both technical teams and business stakeholders.<br>
 
+---
 
 ## Generative AI Statement<br>
 During these projects, I used Generative AI tools as a supplemental learning and debugging assistant to clarify Python library syntax, troubleshoot runtime or shape-mismatch errors, and explore alternative model-evaluation approaches. Every code block, hyperparameter choice, and analytical conclusion was independently executed, verified against course materials and dataset outputs, and written to reflect my own understanding of the underlying machine learning principles.<br>
 
-
+---
 
 ## Projects Completed in This Course<br>
 * Project 1 Chapter 1: Machine Learning Review<br>
@@ -31,6 +34,7 @@ During these projects, I used Generative AI tools as a supplemental learning and
 * Project 6 Chapter 10: Artificial Neural Networks<br>
 * Project 7 Chapter 16: Natural Language Processing<br>
 
+---
 
 ## Link to the Project Notebooks<br>
 * [Link to Project on Google](https://drive.google.com/drive/folders/1kt_kcdvHRTS-iUrfX3NWNdIvz3d_j0JU?usp=sharing)<br>
