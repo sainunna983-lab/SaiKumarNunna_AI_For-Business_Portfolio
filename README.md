@@ -37,4 +37,5 @@ During these projects, I used Generative AI tools as a supplemental learning and
 ---
 
 ## Link to the Project Notebooks<br>
-* [Link to Project on Google](https://drive.google.com/drive/folders/1kt_kcdvHRTS-iUrfX3NWNdIvz3d_j0JU?usp=sharing)<br>
+* [Link to Project on Google]
+* (https://drive.google.com/drive/folders/1kt_kcdvHRTS-iUrfX3NWNdIvz3d_j0JU?usp=sharing)<br>
